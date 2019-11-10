@@ -15,10 +15,10 @@ To upload a new firmware you need a **STLink v2** or newer programmer or a **ST 
 ### 2. Connect Nucleo to your computer.
     Plug usb cable into your computer and into the Nucleo board.
 
-### 3. Turn on Erwhi robot or just the Sengi.<br>
+### 3. Turn on Erwhi robot or just the Sengi.
     You can power Sengi by turning on Erwhi robot.
     If you are working on standalone Sengi board you can power it from exposed pins +5V and GND.
 
 ### 4. Upload firmware
-    In PlatformIO, press **CTRL+ALT+U**, or the upload button, to flash new firmware to Sengi board.
+    In PlatformIO, press CTRL+ALT+U, or the upload button, to flash new firmware to Sengi board.
     If everything is correct you should see an "Firmware uploaded correctly" message in yellow in PlatformIO terminal.
